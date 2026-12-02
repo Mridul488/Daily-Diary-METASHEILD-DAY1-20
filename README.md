@@ -2,7 +2,7 @@
 CRN 2415194
 URN 2435093
 TRAINING AT ANSH INFOTECH
-CYBWE SECURITY - METASHEILD 
+CYBER SECURITY - METASHEILD 
 
 ## Day 1 – Introduction to Cybersecurity and Project Selection
 
